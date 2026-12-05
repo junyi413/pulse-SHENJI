@@ -1,7 +1,7 @@
 # Pulse
 
 <img src="assets/pulse-logo.png" alt="Pulse" width="80">
-## [神☯机▪SHENJI] (https://shenji-resource-workbench-09920.app.workbuddy.host/?sharecode=D3KACNHCUW)**
+## [神☯机▪SHENJI] (https://shenji-resource-workbench-09920.app.workbuddy.host/?sharecode=D3KACNHCUW)
 
 **不只是打开文件夹，而是把文件、素材和日常工作整理到一起。**
 
